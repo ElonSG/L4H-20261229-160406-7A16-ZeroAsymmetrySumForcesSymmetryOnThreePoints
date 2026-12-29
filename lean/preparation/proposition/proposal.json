@@ -1,0 +1,81 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The rotational 4-cycle is the minimal such non-metric witness",
+      "id": "minimality",
+      "lean_fragment": "∀ (d : Fin 3 → Fin 3 → ℝ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a three-vertex example exists (it does not",
+      "id": "three",
+      "lean_fragment": "(∀ x, finitePenchant d x = 0) → ∀ x y, d x y = d y x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-40b780ffdbf28c31429b91d16bbaca0f449da365",
+  "reading": {
+    "en": {
+      "contribution": "The source asserts that no nonsymmetric separated quasi-metric on three points can have zero pointwise asymmetry sums at every point.",
+      "credit": "The assertion and source notation are from Yaé U. Gaba in the cited edition.",
+      "motivation": "This decides the three-point assertion on which the source's proposed minimality of its four-point example depends.",
+      "statement": "The source asserts that no nonsymmetric separated quasi-metric on three points can have zero pointwise asymmetry sums at every point.",
+      "title": "Gaba’s three point symmetry assertion"
+    },
+    "zh": {
+      "contribution": "原文断言：三个点上不存在每点反对称差行和均为零的非对称 T₀ 拟度量。",
+      "credit": "命题和原始记号来自 Yaé U. Gaba 的固定版预印本。",
+      "motivation": "判定原文四点例子最小性所依赖的三点断言。",
+      "statement": "原文断言：三个点上不存在每点反对称差行和均为零的非对称 T₀ 拟度量。",
+      "title": "Gaba 的三点对称性断言"
+    }
+  },
+  "repository": "lean4human/L4H-20261229-160406-7A16-ZeroAsymmetrySumForcesSymmetryOnThreePoints",
+  "review_scope": {
+    "boundary_cases": "Repeated arguments remain in the domain of the triangle and separation laws. This point is the mathematical exclusion of a three-point example, separate from the source's claim about what its search program printed.",
+    "correspondence": {
+      "conclusion": "The source asserts that no nonsymmetric separated quasi-metric on three points can have zero pointwise asymmetry sums at every point.",
+      "correspondence": "The distance is represented by a real-valued function with the exact diagonal, triangle and separation constraints when required. Summing over all points has the same value as removing the current point because its self difference is zero.",
+      "definitions": "Fin 3 fixes the cardinality. A relabeling of any three-point space gives a function on this domain. Failure of symmetry is exactly the relevant meaning of non-metric for a separated quasi-metric.",
+      "hypotheses": "There are exactly three points. The distance is a real-valued separated quasi-metric. At every point the finite pointwise sum of asymmetries is zero.",
+      "reviewer": "site-review-I67shXPVwAR3jm0PwpuybwKxiI-cQp00gZTIryy2Ygc",
+      "scope": "This point uses only the named claim inside Section 3 and retains the exact finite domain.",
+      "source_statement": "The source asserts that no nonsymmetric separated quasi-metric on three points can have zero pointwise asymmetry sums at every point."
+    },
+    "dependencies": "Lean 4 with the pinned Mathlib real-number, finite-sum and finite-type definitions.",
+    "domains": "There are exactly three points. The distance is a real-valued separated quasi-metric. At every point the finite pointwise sum of asymmetries is zero.",
+    "nonvacuity": "The finite domains include ordinary metrics and the explicitly stated finite quasi-metrics. The definitions do not force symmetry unless it is an explicit hypothesis or the assertion being tested.",
+    "preparer": "site-publication-40b780ffdbf28c31429b91d16bbaca0f449da365",
+    "reviewer": "site-review-I67shXPVwAR3jm0PwpuybwKxiI-cQp00gZTIryy2Ygc",
+    "source_sha256": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342",
+    "target_digest": "7d940ca91cde7a08ea07df3d7d4b6f47918a2d7cf5969911f9c9bc3169700873"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Yaé U. Gaba"
+    ],
+    "locator": "Section 3, page 6, final paragraph after Example 3.2",
+    "path": "README.md",
+    "prior_credit": "Yaé U. Gaba wrote the source assertion. The submitted three point counterexample was independently verified during review.",
+    "revision": "40b780ffdbf28c31429b91d16bbaca0f449da365",
+    "sha256": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342"
+  },
+  "source_digest": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342",
+  "sources": {
+    "README.md": {
+      "sha256": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef finiteT0QuasiMetric (X : Type) (d : X → X → ℝ) : Prop :=\n  (∀ x y, 0 ≤ d x y) ∧ (∀ x, d x x = 0) ∧\n  (∀ x y z, d x z ≤ d x y + d y z) ∧\n  (∀ x y, d x y = 0 → d y x = 0 → x = y)\n\ndef finitePenchant {X : Type} [Fintype X] (d : X → X → ℝ) (x : X) : ℝ :=\n  ∑ y : X, (d x y - d y x)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (d : Fin 3 → Fin 3 → ℝ), finiteT0QuasiMetric (Fin 3) d →\n    (∀ x, finitePenchant d x = 0) → ∀ x y, d x y = d y x\n",
+    "state": "preparing",
+    "target_digest": "7d940ca91cde7a08ea07df3d7d4b6f47918a2d7cf5969911f9c9bc3169700873"
+  },
+  "target_id": "proposition"
+}

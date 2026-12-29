@@ -1,0 +1,37 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "On two points an individual row sum consists of the single forward-minus-reverse distance, so a zero row sum forces equality.",
+      "clause": "minimality",
+      "conclusion": "The universal symmetry conclusion expresses the negative existence assertion recorded in the final paragraph of page 6.",
+      "definitions": "The distance admits zeros in one direction but satisfies mutual-zero separation, exactly as in the original T0 requirement.",
+      "dependencies": "The finite sum uses the same disymmetry sign and adds only the diagonal zero. Triangle inequalities hold because both legs are at least one on distinct triples.",
+      "hypotheses": "Nonnegativity, self-distance zero, triangle and mutual-zero separation are all in the quasi-metric predicate; all three row sums must vanish.",
+      "nonvacuity": "The triangle with forward entries two and reverse entries one satisfies every assumption while its 0-to-1 entry differs from the reverse.",
+      "quantifiers": "The Lean formulation universally quantifies real-valued distance functions on Fin three and then quantifies over every point and ordered pair.",
+      "scope_and_credit": "The assigned source asserts no three-point witness on page 6. The target is a transcription of that assertion with its refutation kept separate.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "On two points an individual row sum consists of the single forward-minus-reverse distance, so a zero row sum forces equality.",
+      "clause": "three",
+      "conclusion": "For each ordered pair the two distances must agree if the three original pointwise sums vanish. The constructed directed triangle falsifies that implication.",
+      "definitions": "The distance admits zeros in one direction but satisfies mutual-zero separation, exactly as in the original T0 requirement.",
+      "dependencies": "The finite sum uses the same disymmetry sign and adds only the diagonal zero. Triangle inequalities hold because both legs are at least one on distinct triples.",
+      "hypotheses": "Nonnegativity, self-distance zero, triangle and mutual-zero separation are all in the quasi-metric predicate; all three row sums must vanish.",
+      "nonvacuity": "The triangle with forward entries two and reverse entries one satisfies every assumption while its 0-to-1 entry differs from the reverse.",
+      "quantifiers": "The Lean formulation universally quantifies real-valued distance functions on Fin three and then quantifies over every point and ordered pair.",
+      "scope_and_credit": "The assigned source asserts no three-point witness on page 6. The target is a transcription of that assertion with its refutation kept separate.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b88f0abf2b00ff95e5704a47cd28dec9ed8c76b59394ede67e53bccb36a1a337",
+  "repository": "lean4human/L4H-20261229-160406-7A16-ZeroAsymmetrySumForcesSymmetryOnThreePoints",
+  "reviewer_operation": "site-review-I67shXPVwAR3jm0PwpuybwKxiI-cQp00gZTIryy2Ygc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "On three vertices an asymmetric separated quasi-metric with every row sum zero is exactly a refutation of the encoded universal statement. Fixing Fin three preserves the cardinality, the finite sum agrees with Definition 2.1, and the symmetric conclusion is pairwise.",
+  "source_digest": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342",
+  "target_id": "proposition"
+}
