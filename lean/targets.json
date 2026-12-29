@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261229-160406-7A16-ZeroAsymmetrySumForcesSymmetryOnThreePoints",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7d940ca91cde7a08ea07df3d7d4b6f47918a2d7cf5969911f9c9bc3169700873",
+      "source": {
+        "revision": "40b780ffdbf28c31429b91d16bbaca0f449da365",
+        "path": "README.md",
+        "sha256": "9dbab693aa7e9238245305b6eac8262cecdb76165fa5a98275f11e9c53cdd342",
+        "authors": [
+          "Yaé U. Gaba"
+        ],
+        "locator": "Section 3, page 6, final paragraph after Example 3.2",
+        "prior_credit": "Yaé U. Gaba wrote the source assertion. The submitted three point counterexample was independently verified during review."
+      },
+      "reading": {
+        "en": {
+          "statement": "The source asserts that no nonsymmetric separated quasi-metric on three points can have zero pointwise asymmetry sums at every point.",
+          "title": "Gaba’s three point symmetry assertion",
+          "value": "Records the refuted source assertion with its exact hypotheses and a reproducible finite counterexample."
+        },
+        "zh": {
+          "statement": "原文断言：三个点上不存在每点反对称差行和均为零的非对称 T₀ 拟度量。",
+          "title": "Gaba 的三点对称性断言",
+          "value": "保留原文断言及其精确假设，并给出可复验的有限反例。"
+        }
+      }
+    }
+  }
 }
